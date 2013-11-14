@@ -6,7 +6,7 @@ Actually, there is some useful information buried in there.  Somewhere in digits
 
 Digit 9 is also useful.  It is the check digit, and the value of it is determined my a mathematical formula. That allows the D.M.V. to determine whether you copied the other sixteen digits correctly when you went to register your new car.  [see researchmaniacs.com](http://researchmaniacs.com/VIN/VIN-Decoder.html)
 
-When I call the International Harvester dealer to buy parts, what do you suppose the man ask for?  The first question he asks is "what are the last seven digits of your VIN?"  Why seven?  Because the guys who designed the parts inventory system knew that was all they needed.  He punches in those seven digits, and his computer can identify every part on the chassis, and all of the other extra information which was so cunningly encoded in the other ten digits -- and displays them in a reader-friendly format. They were completely unnecessary for the data processing system.  The other data belongs in nice, readable, searchable columns in your database -- not crunched into what ought to be a simple identification number.
+But, when I call the International Harvester dealer to order parts, what do you suppose the man asks for?  The first question he asks is "what are the last seven digits of your VIN?"  Why seven?  Because the guys who designed the parts inventory system knew that was all they needed.  He punches in those seven digits, and his computer can identify every part on the chassis, and all of the other extra information which was so cunningly encoded in the other ten digits -- and displays them in a reader-friendly format. They were completely unnecessary for the data processing system.  The other data belongs in nice, readable, searchable columns in your database -- not crunched into what ought to be a simple identification number.
 
 ### Computers are better at counting than humans are.
 
@@ -17,6 +17,8 @@ How about people: do we make mistakes?  Let me mention the time when I was at th
 Then there was the time I introduced my daughter, Rebekah, to a new group of people.  She said: "Dad, my name is Deborah.  Rebekah is my sister."  I am not absent minded.  Its just that sometimes my mind is present elsewhere.  
 
 Is your check register correct every month?  Really??
+
+Let the computer generate your numeric series.
 
 ### Identification numbers which are issued by separate agencies are structured.
 
