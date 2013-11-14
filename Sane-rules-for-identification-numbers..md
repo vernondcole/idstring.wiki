@@ -22,6 +22,6 @@ Let the computer generate your numeric series.
 
 ### Identification numbers which are issued by separate agencies are structured.
 
-To be fair, I must admit that I oversimplified my argument about only needing seven digit for a VIN.  That is true only if you already know the identity of the manufacturer.  In the example I gave, the parts department already knew who manufactured their vehicles -- they did.  Otherwise we would have had to use some method to identify the manufacturer, such as the first two digits of the VIN.  Ford and G.M. are both allow to use their seven-digit serial number freely, and they might issue identical values for that field. It, alone, is not unique. 
+To be fair, I must admit that I oversimplified my argument about only needing seven digit for a VIN.  That is true only if you already know the identity of the manufacturer.  In the example I gave, the parts department already knew who manufactured their vehicles -- they did.  Otherwise we would have had to use some method to identify the manufacturer, such as the first two digits of the VIN.  Ford and G.M. are both allowed to issue their seven-digit serial number freely, and they might very likely issue identical values. The serial number region, alone, is not unique. 
 
-So it is with most identification numbers. A central authority issues blocks of numbers to subordinates, who can then issue any number in their assigned block without fear of duplication.  
+So it is with most identification numbers. A central authority issues blocks of numbers to subordinates, who can then issue any number in their assigned block without fear of duplication, or cross checking with others.  
