@@ -36,7 +36,7 @@ One special case of generated identification numbers is the UUID or GUID.  The t
 
 ### Larger alphabets make shorter id numbers. (But don't confuse O with 0)
 
-If I restrict my id numbers to Arabic digits, I can identify 100 things (ten times ten) with a two digit number: 00 through 99.  If I expand my alphabet to hexadecimal digits, I can identify 254 (sixteen times sixteen) things: 00 through FF.  If I use the A to Z alphabet, I can AA to ZZ can identify 676 things (26 times 26). 
+If I restrict my id numbers to Arabic digits, I can identify 100 things (ten times ten) with a two digit number: 00 through 99.  If I expand my alphabet to hexadecimal digits, I can identify 254 (sixteen times sixteen) things: 00 through FF.  If I use the A to Z alphabet, AA to ZZ can identify 676 things (26 times 26). 
 
 If I were to add the Chinese characters, I could identify thousands of things, but only Chinese readers could tell them apart, so (outside of China) that would be a bad design. Similarly, by using both upper and lower case alphabetic and Arabic numerals, I would have (26 plus 26 plus 10 = 62.  62 times 62) 3844 combinations between 00 and zz.  But again, we have problems with reading, especially reading the numbers aloud.  Most people pronounce the Arabic digit "0" as "oh" rather than "zero".  But "oh" is actually a letter -- one that looks a great deal like zero.  It is easy to confuse lower-case "L" and upper case "I" with Arabic one. "Z" looks like "2" and "Q" like "oh" and "zero".  
 
