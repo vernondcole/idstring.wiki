@@ -1,4 +1,4 @@
-### Embedded information adds size without utility.
+### Warning: Embedded information adds size without adding utility.
 
 Ever wonder why the Vehicle Identification Number on your car is seventeen digits long?  Does General Motors actually expect to manufacture one car for every water molecule in the Pacific Ocean? No.  Only the last seven digits actually identify your car.  The other ten carry other information: like what continent your car was manufactured upon, and in what country, and in which factory of which manufacturer ... none of which you care about.  You already know who the manufacturer was because it is printed in plain text on your registration.  Digit 10 tells what model year your car is, provided you have a chart to look on, and after you check digit 7 to see which of two charts to use.  Or, you can look on your registration.  
 
