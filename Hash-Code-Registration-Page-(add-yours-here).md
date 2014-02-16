@@ -1,4 +1,4 @@
-# Register your hash code here:
+### Register your hash code here:
 In the spirit of Python programming (we are all consenting adults here) you may use this wiki to inform fellow IdString users that you intend to use a given hash code value.  Please actually use any codes you claim.  Type the code name in bold, followed by your identity, and a brief note about the use of the code.
 Try to keep them in alphabetical order.
 
@@ -8,4 +8,4 @@ Try to keep them in alphabetical order.
 
 **TEST** vernondcole@gmail.com  This code will be reserved for testing.  (You guessed that.)
 
-**X** <anyone>  an unregistered use different from the default.
+**X** anyone@anywhere  an unregistered use different from the default.
