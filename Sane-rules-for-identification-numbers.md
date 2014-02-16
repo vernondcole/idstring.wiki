@@ -4,13 +4,13 @@ Ever wonder why the Vehicle Identification Number on your car is seventeen digit
 
 Actually, there is some useful information buried in there.  Somewhere in digits 4 to 8 (it varies, depending on the manufacturer) there will be the "engine code" which will help your mechanic to buy the correct parts.
 
-Digit 9 is also useful.  It is the check digit, and the value of it is determined my a mathematical formula. That allows the D.M.V. to determine whether you copied the other sixteen digits correctly when you went to register your new car.  [see researchmaniacs.com](http://researchmaniacs.com/VIN/VIN-Decoder.html)
+Digit 9 is also useful.  It is the check digit, and the value of it is determined by a mathematical formula which allows the D.M.V. to determine whether you copied the other sixteen digits correctly when you went to register your new car.  [see researchmaniacs.com](http://researchmaniacs.com/VIN/VIN-Decoder.html)
 
 But, when I call the International Harvester dealer to order parts, what do you suppose the man asks for?  The first question he asks is "what are the last seven digits of your VIN?"  Why seven?  Because the guys who designed the parts inventory system knew that was all they needed.  He punches in those seven digits, and his computer can identify every part on the chassis, and all of the other extra information which was so cunningly encoded in the other ten digits -- and displays them in a reader-friendly format. They were completely unnecessary for the data processing system.  The other data belongs in nice, readable, searchable columns in your database -- not crunched into what ought to be a simple identification number.
 
 ### People are dynamic, numbers are static.
 
-Even more dangerous than embedding meaning into serial numbers for objects, is attempting to do that with humans.  Roles in an organization change rapidly (in terms of data storage) and should never be considered in assigning ID numbers. People change their names with changes in marital status or religion or gender or whim.  In order for data storage to be consistent, a human must be assigned a private, unalterable code id.  All other information concerning that person may change, including name, date of birth (it may have been incorrect), and national social registration number.
+Even more dangerous than embedding meaning into serial numbers for objects, is attempting to do that with humans.  Roles in an organization change rapidly (in terms of data storage) and should never be considered in assigning ID numbers. People change their names when they change marital status or religion or gender or whim.  In order for data storage to be consistent, a human must be assigned a private, unalterable code id.  All other information concerning that person may change, including name, date of birth (it may have been incorrect), and national social registration number.
 
 ### Computers are better at counting than humans are.
 
@@ -26,7 +26,7 @@ Let the computer generate your numeric series.
 
 ### Identification numbers which are issued by separate agencies are structured.
 
-To be fair, I must admit that I oversimplified my argument about only needing seven digit for a VIN.  That is true only if you already know the identity of the manufacturer.  In the example I gave, the parts department already knew who manufactured their vehicles -- they did.  Otherwise we would have had to use some method to identify the manufacturer, such as the first two digits of the VIN.  Ford and G.M. are both allowed to issue their seven-digit serial number freely, and they might very likely issue identical values. The serial number region, alone, is not unique. 
+To be fair, I must admit that I oversimplified my argument about only needing seven digits for a VIN.  That is true only if you already know the identity of the manufacturer.  In the example I gave, the parts department already knew who manufactured their vehicles -- they did.  Otherwise we would have had to use some method to identify the manufacturer, such as the first two digits of the VIN.  Ford and G.M. are both allowed to issue their seven-digit serial number freely, and they might very likely issue identical values. The serial number region, alone, is not unique. 
 
 So it is with most identification numbers. A central authority issues blocks of numbers to subordinates, who can then issue any number in their assigned block without fear of duplication, or cross checking with others.  
 
