@@ -44,6 +44,8 @@ A reasonable compromise is:  The Arabic digits "0" to "9", and the upper-case al
 
 Even identification numbers which (usually) never leave the computer, such as the UPC numbers on retail goods and the "routing codes" for bank accounts can become garbled. For that reason, those numbers are given a "check digit" as a quick check that they were transmitted correctly. The chance of confusion grows rapidly if a human becomes part of the transmission link -- such as writing or typing a number.  The existence of a check digit helps ensure against common errors, since it can be verified immediately at data entry time.  If the check digit does not match, re-enter the data.
 
-By altering the formula which generates the check digit, it is also possible to determine that your input is not only correct, but of an appropriate family.  Different "families" would produce a different check digit for the same base string. So, for example, a six digit patient number would never match with a six digit supply code.
+By altering the formula which generates the check digit, it is also possible to determine that your input is not only correct, but of an appropriate family.  Different "families" would produce a different check digit for the same base string. So, for example, a six digit patient number would never match with a six digit supply code. This is most easily accomplished by prepending a known string (hash code) to the calculation of the check digit.
+
+A wiki table for registration of IdString hash codes will be found adjacent to this wiki page.
 
 
