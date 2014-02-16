@@ -18,13 +18,11 @@ Can computers make mistakes?  Sure they can.  Power spikes and cosmic rays happe
 
 How about people: do we make mistakes?  Let me mention the time when I was at the 7-11 convenience store, and had to write out a check for eleven dollars and seven cents.  On the first try, I got the name of the store right, but wrote the check for seven dollars and eleven cents.  Second try, I got the amount right, but wrote the name of the store as 11-7.  The third try I actually got it right -- by writing very slowly and carefully.  Digit transpositions are the most common data entry error.
 
-Then there was the time I introduced my daughter, Rebekah, to a new group of people.  She said: "Dad, my name is Deborah.  Rebekah is my sister."  I am not absent minded.  Its just that sometimes my mind is present elsewhere.  
-
 Is your check register correct every month?  Really??
 
 Let the computer generate your numeric series.
 
-### Identification numbers which are issued by separate agencies are structured.
+### But, Identification numbers which are issued by separate agencies may be structured.
 
 To be fair, I must admit that I oversimplified my argument about only needing seven digits for a VIN.  That is true only if you already know the identity of the manufacturer.  In the example I gave, the parts department already knew who manufactured their vehicles -- they did.  Otherwise we would have had to use some method to identify the manufacturer, such as the first two digits of the VIN.  Ford and G.M. are both allowed to issue their seven-digit serial number freely, and they might very likely issue identical values. The serial number region, alone, is not unique. 
 
