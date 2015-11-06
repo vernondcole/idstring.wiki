@@ -38,7 +38,7 @@ If I restrict my id numbers to Arabic digits, I can identify 100 things (ten tim
 
 If I were to add the Chinese characters, I could identify thousands of things, but only Chinese readers could tell them apart, so (outside of China) that would be a bad design. Similarly, by using both upper and lower case alphabetic and Arabic numerals, I would have (26 plus 26 plus 10 = 62.  62 times 62) 3844 combinations between 00 and zz.  But again, we have problems with reading, especially reading the numbers aloud.  Most people pronounce the Arabic digit "0" as "oh" rather than "zero".  But "oh" is actually a letter -- one that looks a great deal like zero.  It is easy to confuse lower-case "L" and upper case "I" with Arabic one. "Z" looks like "2" and "Q" like "oh" and "zero".  
 
-A reasonable compromise is:  The Arabic digits "0" to "9", and the upper-case alphabet "A" to "Y" but leaving out "I", "O", and "Q". The resulting 32 character alphabet gives (32 times 32) 1024 combinations for a two-digit number "00" to "YY". 
+A reasonable compromise is:  The Arabic digits "0" to "9", and the upper-case alphabet "A" to "Y" but leaving out "I", "O", and "Q". The resulting 32 character alphabet gives (32 times 32) 1024 combinations for a two-digit number "00" to "YY". Seven digits can give 34,359,738,368 combinations: four times world population.
 
 ### Check digits are your friend
 
@@ -47,5 +47,3 @@ Even identification numbers which (usually) never leave the computer, such as th
 By altering the formula which generates the check digit, it is also possible to determine that your input is not only correct, but of an appropriate family.  Different "families" would produce a different check digit for the same base string. So, for example, a six digit patient number would never match with a six digit supply code. This is most easily accomplished by prepending a known string (hash code) to the calculation of the check digit.
 
 A wiki table for registration of IdString hash codes will be found adjacent to this wiki page.
-
-
