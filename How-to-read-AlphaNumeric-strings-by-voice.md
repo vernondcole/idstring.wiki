@@ -1,4 +1,4 @@
-Pilots, amateur radio operators, military forces, and civil service organizations all over the world use this word list adopted by the International Telecommunication Union. [An official source is http://life.itu.int/radioclub/rr/ap14.htm (don't use the ugly number chart at the bottom of the page) ]
+Pilots, amateur radio operators, military forces, and civil service organizations all over the world use this word list adopted by the International Civil Aviation Organization. see [ICAO](http://www.icao.int/Pages/AlphabetRadiotelephony.aspx) or [US Army](http://army.com/info/alphabet).
 
 Rather than stumbling through "A as in apple, B as in boy", simply speak the phonetic word in place of the letter. My amateur radio call sign is "KF7XM". When I greet a fellow "ham", I will introduce myself something like: `This is Kilo Foxtrot Seven Xray Mike. My name is Vernon: Victor Echo Romeo November Oscar November.` 
 
