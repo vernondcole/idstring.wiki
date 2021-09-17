@@ -4,6 +4,8 @@ Try to keep them in alphabetical order.
 
 **0**  vernondcole@gmail.com -- Don't bother to use this one, it will not change the value of the checksum.
 
+**MULE** vernondcole@gmail.com -- for a project which may involve hybrids of equine species.
+
 **STV**  vernondcole@gmail.com -- Identifies a specific "Submission-time Validation" on [formhub](https://formhub.org/). Values start with "001" and may grow to indefinite size.
 
 **TEST** vernondcole@gmail.com -- This code will be reserved for testing.  (You guessed that.)
