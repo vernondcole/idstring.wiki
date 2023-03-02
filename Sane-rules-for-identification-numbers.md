@@ -26,7 +26,10 @@ Let the computer generate your numeric series.
 
 To be fair, I must admit that I oversimplified my argument about only needing seven digits for a VIN.  That is true only if you already know the identity of the manufacturer.  In the example I gave, the parts department already knew who manufactured their vehicles -- they did.  Otherwise we would have had to use some method to identify the manufacturer, such as the first two digits of the VIN.  Ford and G.M. are both allowed to issue their seven-digit serial number freely, and they might very likely issue identical values. The serial number region, alone, is not unique. 
 
-So it is with most identification numbers. A central authority issues blocks of numbers to subordinates, who can then issue any number in their assigned block without fear of duplication, or cross checking with others.  
+So it is with most identification numbers. A central authority issues blocks of numbers to subordinates, who can then issue any number in their assigned block without fear of duplication, or cross checking with others.
+
+For an idstring, the subordinate entity is defined by the "host" parameter. The "host" string will be embedded into the resulting idstring.
+There is a restriction that "host" strings must always be the same length. The central authority must be aware of that fact.
 
 ### UUIDs are great -- if you are a computer.
 
@@ -38,7 +41,9 @@ If I restrict my id numbers to Arabic digits, I can identify 100 things (ten tim
 
 If I were to add the Chinese characters, I could identify thousands of things, but only Chinese readers could tell them apart, so (outside of China) that would be a bad design. Similarly, by using both upper and lower case alphabetic and Arabic numerals, I would have (26 plus 26 plus 10 = 62.  62 times 62) 3844 combinations between 00 and zz.  But again, we have problems with reading, especially reading the numbers aloud.  Most people pronounce the Arabic digit "0" as "oh" rather than "zero".  But "oh" is actually a letter -- one that looks a great deal like zero.  It is easy to confuse lower-case "L" and upper case "I" with Arabic one. "Z" looks like "2" and "Q" like "oh" and "zero".  
 
-A reasonable compromise is:  The Arabic digits "0" to "9", and the upper-case alphabet "A" to "Y" but leaving out "I", "O", and "Q". The resulting 32 character alphabet gives (32 times 32) 1024 combinations for a two-digit number "00" to "YY". Seven digits can give 34,359,738,368 combinations: four times world population.
+A reasonable compromise is:  The Arabic digits "0" to "9", and the upper-case alphabet "A" to "Y" but leaving out "I", "O", and "Q". The resulting 32 character alphabet gives (32 times 32) 1024 combinations for a two-digit number "00" to "YY". Seven digits can give 34,359,738,368 combinations: four times world population. Idstring uses that alphabet by default, and also converts lower-case letters to upper-case.
+
+When initializing an idstring, a user-chosen alphabet can be substituted using the "alphabet" parameter. If the chosen alphabet contains lower-case letters, the "case_shift" parameter must also be specified, since, for historical reasons, a forced upper-case shift is default.
 
 ### Check digits are your friend
 
@@ -47,3 +52,6 @@ Even identification numbers which (usually) never leave the computer, such as th
 By altering the formula which generates the check digit, it is also possible to determine that your input is not only correct, but of an appropriate family.  Different "families" would produce a different check digit for the same base string. So, for example, a six digit patient number would never match with a six digit supply code. This is most easily accomplished by prepending a known string (hash code) to the calculation of the check digit.
 
 A wiki table for registration of IdString hash codes will be found adjacent to this wiki page.
+
+Passing "hash=None" will disable generation and testing of check digits.
+
