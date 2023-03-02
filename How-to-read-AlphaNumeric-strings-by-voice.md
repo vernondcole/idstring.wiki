@@ -4,7 +4,7 @@ Rather than stumbling through "A as in apple, B as in boy", simply speak the pho
 
 Practice for an hour, with a friend, taking turns reading each other technical information (such as a mailing list) and you will sound like an old pro at this.
  
-A--Alfa
+A--Alfa (note: the misspelling is intentional, so that non-English speakers don't try to pronounce the "ph" in "alpha".)
 
 B--Bravo
 
@@ -32,9 +32,9 @@ M--Mike
 
 N--November
 
-O--Oscar
+O--Oscar  (say "OS-kah")
 
-P--Papa
+P--Papa  ("pah-PAH")
 
 Q--Quebec  (pronounced: "KAY-beck")
 
