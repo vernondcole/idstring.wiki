@@ -1,6 +1,6 @@
 Welcome to the idstring wiki!
 
-The most complete documentation for how to use IDstring is found in the sample file [../sample_with_database.py](https://github.com/vernondcole/idstring/blob/master/sample_with_database.py) and in [tests/testidstring.py](https://github.com/vernondcole/idstring/blob/master/tests/testidstring.py)
+The most complete documentation for how to use IDstring is found in the sample file [../sample_seedstore.py](https://github.com/vernondcole/idstring/blob/master/sample_with_database.py) and in [tests/testidstring.py](https://github.com/vernondcole/idstring/blob/master/tests/testidstring.py)
 as well as [README.md](https://github.com/vernondcole/idstring/blob/master/README.md).
 
 The sample program creates a simple sqlite database with two tables. One propigates a list of names with serial ID numbers.
